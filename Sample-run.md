@@ -88,3 +88,5 @@ mean theta (best) = { QueenValueEn = 0.7541; QueenValueOp = 0.8734; }
 
 ...
 ```
+
+[plot](https://fsmosca.github.io/spsa/)
