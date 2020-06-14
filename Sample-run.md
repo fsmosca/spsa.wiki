@@ -72,5 +72,19 @@ mean theta (all)  = { QueenValueEn = 0.6493; QueenValueOp = 0.6514; }
 mean goal (best)  = -0.61155197828342
 mean theta (best) = { QueenValueEn = 0.6443; QueenValueOp = 0.6652; }
 -----------------------------------------------------------------
+
+...
+
+theta  = { QueenValueEn = 0.7897; QueenValueOp = 0.9255; }
+**args = { QueenValueEn = 0.7618; QueenValueOp = 0.9365; }
+goal   = 0.8714711202573822
+**args = { QueenValueEn = 0.8176; QueenValueOp = 0.9145; }
+goal   = 0.6212733840147103
+iter = 150
+mean goal (all)   = -0.6634304963413845
+mean theta (all)  = { QueenValueEn = 0.7851; QueenValueOp = 0.8871; }
+mean goal (best)  = -0.8054456275014665
+mean theta (best) = { QueenValueEn = 0.7541; QueenValueOp = 0.8734; }
+
 ...
 ```
