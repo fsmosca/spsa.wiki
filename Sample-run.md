@@ -3,6 +3,8 @@ QueenValueOp 0.65 is internally multiplied by 1000, so 0.65x1000 is 650. Let's s
 
 There are 4 games played per match before measuring the gradient. Max iteration is set to 10000.
 
+[Queen piece value plot](https://fsmosca.github.io/spsa/)
+
 ```
 PS D:\github\spsa> python game-optimizer.py QueenValueOp 0.65 QueenValueEn 0.65                                         parameters = QueenValueOp 0.65 QueenValueEn 0.65
 read_parameters :  THETA_0 = { QueenValueEn = 0.6500; QueenValueOp = 0.6500; }
@@ -88,5 +90,3 @@ mean theta (best) = { QueenValueEn = 0.7541; QueenValueOp = 0.8734; }
 
 ...
 ```
-
-[plot](https://fsmosca.github.io/spsa/)
