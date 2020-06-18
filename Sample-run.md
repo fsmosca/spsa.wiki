@@ -1,7 +1,15 @@
-Tyring to optimize Deuterium's queen piece values in opening and ending.
-QueenValueOp 0.65 is internally multiplied by 1000, so 0.65x1000 is 650. Let's see if it is able to increase it from 650.
+Tyring to optimize Deuterium's queen piece values in opening and ending. There are 2 engines, test_engine and base_engine. base_engine uses QueenValueOp=650, QueenValueEn=650. The test_engine (that starts with 650 queen values too) tries to optimize its queen values against the base_engine. The idea is to see if the test_engine's queen values would increase close to 1000 the optimal value for queen.
 
 There are 4 games played per match before measuring the gradient. Max iteration is set to 100.
+
+In `--param "QueenValueOp 650 300 1500 1000, QueenValueEn 650 300 1500 1000"`  
+* 650 is the initial value  
+* 300 is the minimum  
+* 1500 is the maximum  
+* 1000 is the factor  
+The value that is sent to the spsa optimizer is the initial_value/factor or 650/1000 or 0.650. If you send 650 to the optimizer, it will only give small changes to the value.
+
+The optimizer will consider the min and max settings.
 
 [Queen piece value plot](https://fsmosca.github.io/spsa/)
 
@@ -63,3 +71,7 @@ mean theta (best) = {'QueenValueOp': {'value': 1023, 'min': 300, 'max': 1500, 'f
 minimum = {'QueenValueOp': {'value': 1.0381704573360553, 'min': 300, 'max': 1500, 'factor': 1000}, 'QueenValueEn': {'value': 1.2090099528221225, 'min': 300, 'max': 1500, 'factor': 1000}}
 
 ```
+
+The final value is then multiplied by factor to get the value in cp. 
+* QueenValueOp = 1.038 x 1000 = 1038
+* QueenValueEn = 1.209 x 1000 = 1209  
